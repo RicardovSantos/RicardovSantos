@@ -95,19 +95,11 @@ A oferta está organizada em quatro frentes: **Software & Products**, **AI & Aut
 
 <div align="center">
 
-<a href="https://portifolio.ricardosantosdev.tech/projetos/eneven-hub.html">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/main/assets/brand/hub-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/main/assets/brand/hub-light.webp" />
-    <img src="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/main/assets/brand/hub-light.webp" height="72" alt="Eneven Hub" />
-  </picture>
-</a>
-
 <img src="https://img.shields.io/badge/19%20MCPs-PR%C3%93PRIOS-6117C4?style=for-the-badge&labelColor=07080D" alt="19 MCPs próprios" />
 <img src="https://img.shields.io/badge/VPS%20LINUX-DOCKER-00E5A0?style=for-the-badge&labelColor=07080D" alt="VPS Linux com Docker" />
 <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%95ES-n8n-A78BFA?style=for-the-badge&labelColor=07080D" alt="Automações em n8n" />
 
-<sub><em>Produtos próprios: Eneven Agenda, Eneven Delivery e Eneven Hub.</em></sub>
+<sub><em>A Eneven tem produtos próprios, que aparecem em destaque na próxima seção.</em></sub>
 
 </div>
 
@@ -194,7 +186,7 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
 <table width="100%">
 <tr>
 <td width="24%" align="right" valign="middle"><strong>Backend</strong></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,py&theme=dark" alt="Node.js, Express, Python" /></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,py&theme=dark" alt="Node.js, Express, NestJS, Python" /></td>
 </tr>
 <tr>
 <td align="right" valign="middle"><strong>Estudando na faculdade</strong></td>
@@ -202,7 +194,7 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
 </tr>
 <tr>
 <td align="right" valign="middle"><strong>Frontend</strong></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap" /></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js" /></td>
 </tr>
 <tr>
 <td align="right" valign="middle"><strong>Dados</strong></td>
@@ -211,6 +203,10 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
 <tr>
 <td align="right" valign="middle"><strong>Infra e automação</strong></td>
 <td valign="middle"><img src="https://skillicons.dev/icons?i=docker,linux,cloudflare,vercel&theme=dark" alt="Docker, Linux, Cloudflare, Vercel" />&nbsp;<img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" height="48" /></td>
+</tr>
+<tr>
+<td align="right" valign="middle"><strong>IA e integração</strong></td>
+<td valign="middle"><img src="https://img.shields.io/badge/Servidores%20MCP-6117C4?style=for-the-badge&labelColor=0D1117" alt="Servidores MCP" />&nbsp;<img src="https://img.shields.io/badge/Claude%20API-A78BFA?style=for-the-badge&labelColor=0D1117" alt="Claude API" />&nbsp;<img src="https://img.shields.io/badge/Webhooks%20e%20APIs%20REST-0D1117?style=for-the-badge" alt="Webhooks e APIs REST" /></td>
 </tr>
 <tr>
 <td align="right" valign="middle"><strong>Ferramentas</strong></td>
