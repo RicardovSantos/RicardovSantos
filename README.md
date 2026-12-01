@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:07080D,40:2A0A4F,65:6117C4,100:07080D&text=RICARDO%20SANTOS&fontSize=54&fontColor=FFFFFF&fontAlignY=44&desc=Desenvolvedor%20Web%20J%C3%BAnior%20%C2%B7%20Front-end%20%2B%20Back-end%20%C2%B7%20Automa%C3%A7%C3%A3o%20com%20IA&descAlignY=66&descSize=15&animation=fadeIn" alt="Ricardo Santos, Desenvolvedor Web Júnior" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:07080D,40:2A0A4F,65:6117C4,100:07080D&text=RICARDO%20SANTOS&fontSize=54&fontColor=FFFFFF&fontAlignY=44&desc=Forward%20Deployed%20Engineer%20%C2%B7%20Product%20Engineer%20%C2%B7%20AI%20Solutions%20Engineer&descAlignY=66&descSize=15&animation=fadeIn" alt="Ricardo Santos, Forward Deployed Engineer, Product Engineer e AI Solutions Engineer" width="100%" />
 
 <a href="https://portifolio.ricardosantosdev.tech">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=00E5A0&center=true&vCenter=true&width=760&height=46&lines=Sistemas+em+produ%C3%A7%C3%A3o+na+minha+VPS%2C+usados+na+Eneven+Tech.;Front-end+%C2%B7+Back-end+%C2%B7+Infra+%C2%B7+Automa%C3%A7%C3%A3o;Fundador+da+Eneven+Tech;Aberto+a+vagas%3A+Desenvolvedor+Web+J%C3%BAnior" alt="Desenvolvedor de Software e Automações" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=00E5A0&center=true&vCenter=true&width=760&height=46&lines=Levo+problemas+de+neg%C3%B3cio+at%C3%A9+a+produ%C3%A7%C3%A3o.;Produtos+digitais+%C2%B7+Integra%C3%A7%C3%B5es+%C2%B7+Automa%C3%A7%C3%A3o+%C2%B7+MCP;Engenheiro+de+Software+%C2%B7+Fundador+da+Eneven+Tech" alt="Levo problemas de negócio até a produção" />
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20DISPON%C3%8DVEL-Est%C3%A1gio%20%7C%20J%C3%BAnior%20%7C%20Trainee-00E5A0?style=flat-square&labelColor=07080D&color=0D1117" alt="Disponível" />
+<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20ABERTO%20A%20OPORTUNIDADES-Engenharia%20de%20Software%20%7C%20FDE%20%7C%20Product%20Engineering%20%7C%20AI%20Solutions-00E5A0?style=flat-square&labelColor=07080D&color=0D1117" alt="Aberto a oportunidades em engenharia" />
 <img src="https://img.shields.io/badge/%F0%9F%93%8D-S%C3%A3o%20Paulo%20%C2%B7%20SP%20%7C%20Presencial%2C%20H%C3%ADbrido%20ou%20Remoto-A78BFA?style=flat-square&labelColor=07080D&color=0D1117" alt="Localização" />
 <img src="https://img.shields.io/badge/%F0%9F%8E%93-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%C2%B7%20UNICID-A78BFA?style=flat-square&labelColor=07080D&color=0D1117" alt="Cursando Ciência da Computação na UNICID" />
 <img src="https://komarev.com/ghpvc/?username=RicardovSantos&style=flat-square&color=6117C4&label=VISITAS" alt="Visitas no perfil" />
@@ -27,48 +27,52 @@
 
 ## `01` &nbsp;QUEM SOU
 
-Sou o Ricardo. Curso **Ciência da Computação** na **UNICID** e trabalho com desenvolvimento de software e automação.
+**Forward Deployed Engineer (FDE) | Product Engineer | AI Solutions Engineer | Engenheiro de Software**
 
-**Os sistemas que construo rodam em produção na minha VPS e são usados no dia a dia da Eneven Tech.**
+*Levo problemas de negócio até a produção. Desenvolvo produtos digitais, integro sistemas e implemento soluções tecnológicas que atendem necessidades reais de operação.*
 
-Aprendi **deploy** publicando e mantendo os meus próprios sistemas. Aprendi **modelagem** fazendo o banco de um CRM que não pode perder lead de ninguém. **Requisito** eu aprendi sentado na frente de dono de estúdio, traduzindo *"quero aparecer no Google"* em escopo, prazo e código.
+Atuo no desenvolvimento de software e na construção de produtos digitais, conectando engenharia, visão de produto e entendimento de negócio.
 
-Além da faculdade, **construo projetos para problemas reais do meu próprio negócio.**
+Meu trabalho começa pela compreensão de um problema real: analiso processos, identifico necessidades, defino requisitos e projeto soluções que envolvem desenvolvimento de aplicações, APIs, bancos de dados, integrações e automações.
+
+Pela Eneven Tech, desenvolvo e mantenho produtos digitais próprios, como Eneven Agenda, Eneven Delivery e Eneven Hub, além de soluções para clientes.
+
+Também desenvolvo servidores MCP e integrações que permitem a agentes de IA consultar informações e executar operações em sistemas reais. Minha experiência inclui automação com n8n, infraestrutura Linux, Docker, implantação e acompanhamento de aplicações em produção.
+
+Sou estudante de Bacharelado em Ciência da Computação na UNICID, do grupo Cruzeiro do Sul, conciliando formação acadêmica com desenvolvimento de software na prática.
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**Front-end**<br/>
-Interface responsiva, mobile-first, feita pra carregar rápido e converter.
+**Produto**<br/>
+Do problema do cliente ao produto no ar, com escopo, decisões e limites escritos.
 
-**Back-end**<br/>
+**Back-end e dados**<br/>
 Regra de negócio, API, autenticação e modelagem relacional.
 
-**Ponta a ponta**<br/>
-Da tela ao container em produção. Fecho o ciclo sem depender de ninguém.
+**Front-end**<br/>
+Interface responsiva, feita para carregar rápido e funcionar no celular.
 
 </td>
 <td width="50%" valign="top">
 
+**Integração e IA**<br/>
+Servidores MCP, assistentes e fluxos n8n ligando WhatsApp, pagamento, e-mail e APIs de terceiros.
+
 **Infra**<br/>
 Deploy, domínio, SSL e monitoramento em VPS Linux com Docker.
 
-**Automação**<br/>
-Fluxos em n8n ligando WhatsApp, planilha, e-mail e API de terceiro.
-
-**Processo**<br/>
-Kanban pra priorizar. Git em tudo, com histórico que dá pra auditar.
+**Operação**<br/>
+Logs, backup, correção e evolução a partir do uso real.
 
 </td>
 </tr>
 </table>
 
-> Estou atrás da **primeira oportunidade formal como desenvolvedor web júnior**. Quero um time onde eu aprenda com gente mais experiente sem perder a autonomia que já exerço hoje.
-
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:07080D,50:6117C4,100:07080D&height=3&animation=twinkling" width="100%" alt="" /></div>
 
-## <img src="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/main/assets/brand/mark.webp" height="22" alt="" /> &nbsp;`02` &nbsp;ENEVEN TECH, ONDE EU APRENDI A ENTREGAR
+## <img src="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/main/assets/brand/mark.webp" height="22" alt="" /> &nbsp;`02` &nbsp;ENEVEN TECH
 
 <div align="center">
 
@@ -80,18 +84,14 @@ Kanban pra priorizar. Git em tudo, com histórico que dá pra auditar.
   </picture>
 </a>
 
-### **Sistemas próprios em produção.**
-### **Sites entregues para clientes.**
+### **Produtos próprios.**
+### **Soluções para clientes.**
 
 </div>
 
-A ideia veio de uma cena que eu via repetir toda semana na rua onde moro. Estúdio que é referência no bairro há dez anos e **não aparece na busca do Google**. Profissional excelente que ainda manda print de portfólio por WhatsApp, porque nunca teve uma página sua.
+A **Eneven Tech** é a empresa de tecnologia que fundei para desenvolver produtos digitais e implementar soluções para empresas, do entendimento do problema até a operação em produção. Ela começou com sites e landing pages para os estúdios do meu bairro. Esse serviço continua, mas hoje é uma das frentes da empresa e não a definição dela.
 
-**Gente boa perdendo cliente por não existir onde o cliente procura.**
-
-Montei a **Eneven Tech** pra fechar essa distância. Site, sistema e automação para negócio que nunca teve a chance de ter.
-
-O que veio junto foi o que curso nenhum me daria. Prazo que não escorrega. Bug em produção com cliente cobrando no WhatsApp. Gente que não fala *"endpoint"*, fala *"não tá abrindo no celular"*. Passei a **versionar direito, testar antes de subir e documentar**, porque o custo de não fazer eu já tinha pago.
+A oferta está organizada em quatro frentes: **Software & Products**, **AI & Automation**, **Digital Solutions** e **Growth & Performance**. São áreas de atuação e não departamentos: a estrutura é enxuta e o meu papel é o de engenharia.
 
 <div align="center">
 
@@ -107,13 +107,13 @@ O que veio junto foi o que curso nenhum me daria. Prazo que não escorrega. Bug 
 <img src="https://img.shields.io/badge/VPS%20LINUX-DOCKER-00E5A0?style=for-the-badge&labelColor=07080D" alt="VPS Linux com Docker" />
 <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%95ES-n8n-A78BFA?style=for-the-badge&labelColor=07080D" alt="Automações em n8n" />
 
-<sub><em>O Eneven Hub é o sistema que eu projetei, construí e uso para tocar a operação da Eneven Tech.</em></sub>
+<sub><em>Produtos próprios: Eneven Agenda, Eneven Delivery e Eneven Hub.</em></sub>
 
 </div>
 
 <br/>
 
-Trabalhando sozinho, **precisei ocupar cadeiras que num time são de várias pessoas.** É de lá que vem a maior parte do que eu sei fazer hoje:
+Numa estrutura enxuta, **ocupo funções que num time grande são de várias pessoas.** É de lá que vem a maior parte do que eu sei fazer hoje:
 
 | Cadeira que ocupei | O que virou competência técnica |
 | :--- | :--- |
@@ -123,7 +123,7 @@ Trabalhando sozinho, **precisei ocupar cadeiras que num time são de várias pes
 | **Integração** | Fluxos `n8n` ligando WhatsApp, e-mail, planilha e API de terceiro |
 | **Suporte** | Depurar em produção *com cliente esperando*, e documentar pra não repetir |
 
-> **A Eneven não é plano B pra vaga nenhuma.** Trabalhar sozinho tem teto e eu já bati nele. Quero entrar num time bom pra aprender em um ano o que sozinho levaria cinco.
+> Quero levar essa visão de ciclo completo para um time de engenharia, em funções como FDE, Product Engineer, AI Solutions Engineer ou Engenheiro de Software.
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:07080D,50:6117C4,100:07080D&height=3&animation=twinkling" width="100%" alt="" /></div>
 
@@ -133,17 +133,21 @@ Trabalhando sozinho, **precisei ocupar cadeiras que num time são de várias pes
 
 <br/>
 
-### Sistemas e automações
+### Produtos próprios e automações
 
 - **[Eneven Agenda](https://portifolio.ricardosantosdev.tech/projetos/eneven-agenda.html)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<a href="https://github.com/RicardovSantos/eneven-agenda-inteligente"><img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /></a><br/>
   SaaS de agendamento online para salões, estética e barbearias. A cliente marca sozinha pelo link do negócio e recebe lembrete automático no WhatsApp pela API oficial da Meta. No ar em [agenda.eneven.com.br](https://agenda.eneven.com.br).<br/>
   `Next.js` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Drizzle` &nbsp;·&nbsp; `Mercado Pago` &nbsp;·&nbsp; `Docker`
 
+- **[Eneven Delivery](https://portifolio.ricardosantosdev.tech/projetos/eneven-delivery.html)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+  Plataforma de pedidos e operação para restaurantes e pizzarias: cardápio por link, painel de pedidos, KDS da cozinha, TV dos entregadores e tela de garçom. Em produção e em evolução; caixa e integrações com iFood e WhatsApp ainda não existem, e a página do projeto diz isso.<br/>
+  `TypeScript` &nbsp;·&nbsp; `NestJS` &nbsp;·&nbsp; `Next.js` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Drizzle` &nbsp;·&nbsp; `Playwright`
+
 - **[Eneven Hub](https://portifolio.ricardosantosdev.tech/projetos/eneven-hub.html)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
-  Sistema interno da Eneven Tech: prospecção, contratos, cobrança, projetos e hospedagem.<br/>
+  Sistema interno da Eneven Tech: prospecção, clientes, contratos, cobrança, projetos, hospedagem e suporte.<br/>
   `Node.js` &nbsp;·&nbsp; `Express` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Mercado Pago` &nbsp;·&nbsp; `Docker`
 
-- **[WinBot MT5](https://portifolio.ricardosantosdev.tech/projetos/winbot.html)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+- **[WinBot MT5](https://portifolio.ricardosantosdev.tech/projetos/winbot.html)** &nbsp;<img src="https://img.shields.io/badge/estudo-experimento-30363D?style=flat-square&labelColor=07080D" alt="estudo e experimento" /><br/>
   Robô de estudo para mini-índice no MetaTrader 5, com estratégias em módulos, travas de risco, backtest e painel web local.<br/>
   `Python` &nbsp;·&nbsp; `unittest`
 
@@ -154,8 +158,6 @@ Trabalhando sozinho, **precisei ocupar cadeiras que num time são de várias pes
 - **Automações n8n** &nbsp;<a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-prospeccao.html"><img src="https://img.shields.io/badge/prospec%C3%A7%C3%A3o-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de prospecção" /></a> <a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-social.html"><img src="https://img.shields.io/badge/posts%20sociais-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de posts" /></a><br/>
   Prospecção no WhatsApp com PostgreSQL e Evolution API. Posts, stories e carrossel publicados sozinhos com Claude, GPT Image e Meta Graph API.<br/>
   `n8n` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Evolution API` &nbsp;·&nbsp; `Meta Graph API`
-
-Os sistemas que construo rodam em produção na minha VPS e são usados no dia a dia da Eneven Tech.
 
 ### Projetos públicos
 
@@ -179,7 +181,7 @@ Os sistemas que construo rodam em produção na minha VPS e são usados no dia a
   Modelagem e scripts SQL de um e-commerce de eletroeletrônicos, com 15 tabelas em MySQL.<br/>
   `MySQL` &nbsp;·&nbsp; `SQL` &nbsp;·&nbsp; `Modelagem de dados`
 
-### Sites e institucional
+### Sites e institucional (entregues e próprios)
 
 - **[Eneven Tech](https://eneven.com.br)**: site da empresa, com serviços, diagnóstico gratuito e SEO técnico.
 - **[Portfólio com assistente de IA](https://portifolio.ricardosantosdev.tech)**: meu portfólio, com o Bryan, um assistente que responde sobre minha stack e experiência. O fluxo roda em n8n numa VPS minha.
@@ -241,28 +243,14 @@ Os sistemas que construo rodam em produção na minha VPS e são usados no dia a
 
 ## `06` &nbsp;COMO EU TRABALHO
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+1. **Entender o contexto:** o processo de hoje, onde se perde tempo e quem usa o resultado.
+2. **Requisitos e escopo:** o que entra, o que fica de fora e como saber que ficou pronto.
+3. **Modelagem e arquitetura:** modelo de dados, regras no servidor e isolamento entre empresas no banco.
+4. **Desenvolvimento e integrações:** aplicações, APIs e integrações que preveem a falha do outro lado.
+5. **Implantação e operação:** VPS Linux com Docker, domínio, SSL, backup e monitoramento.
+6. **Suporte e evolução:** logs, correções e próximas versões a partir do uso real.
 
-Priorizo no **Kanban**, porque assim eu enxergo o processo inteiro e não perco prazo de vista.
-
-Versiono tudo no **Git**, com *commit que dá pra ler depois*.
-
-Faço o **deploy** em VPS com Docker, do container ao domínio com SSL.
-
-</td>
-<td width="50%" valign="top">
-
-**Converso bem com quem não é técnico.** Boa parte do meu trabalho foi explicar decisão de software pra quem nunca abriu um terminal.
-
-Sou organizado e proativo, e insisto num bug *até achar a causa raiz*.
-
-**Inglês básico**, melhorando. Leio documentação sem problema.
-
-</td>
-</tr>
-</table>
+*Não é um processo certificado. É o que repito nos projetos da Eneven e ajusto a cada um.*
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:07080D,50:6117C4,100:07080D&height=3&animation=twinkling" width="100%" alt="" /></div>
 
@@ -270,7 +258,7 @@ Sou organizado e proativo, e insisto num bug *até achar a causa raiz*.
 
 <div align="center">
 
-### Se você procura um desenvolvedor web júnior, me chama.
+### Se você tem um problema de operação para resolver ou uma vaga em engenharia, me chama.
 
 <p>Respondo rápido no WhatsApp e no e-mail. O <strong>currículo em PDF</strong> está no portfólio.</p>
 
