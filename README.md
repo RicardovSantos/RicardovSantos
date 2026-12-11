@@ -125,6 +125,14 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
 
 <br/>
 
+### Código aberto em destaque
+
+<a href="https://github.com/RicardovSantos/cerebro-mcp"><img src="https://raw.githubusercontent.com/RicardovSantos/cerebro-mcp/main/docs/images/banner.svg" width="100%" alt="Cérebro MCP, servidor MCP de segundo cérebro com busca híbrida e escrita protegida" /></a>
+
+- **[Cérebro MCP](https://github.com/RicardovSantos/cerebro-mcp)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /><br/>
+  Servidor MCP que dá memória de longo prazo a assistentes de IA sobre um vault de notas em Markdown. Busca híbrida (BM25 e embeddings com fusão RRF, reranker e grafo de notas), escrita com trava de autorização humana e um commit por escrita. São 19 ferramentas, 89 testes e CI com varredura de segredos. Vem com um vault de exemplo para rodar em um minuto.<br/>
+  `Node.js` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `BM25` &nbsp;·&nbsp; `Embeddings` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `GitHub Actions`
+
 ### Produtos próprios e automações
 
 - **[Eneven Agenda](https://portifolio.ricardosantosdev.tech/projetos/eneven-agenda.html)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<a href="https://github.com/RicardovSantos/eneven-agenda-inteligente"><img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /></a><br/>
