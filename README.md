@@ -95,7 +95,7 @@ A oferta está organizada em quatro frentes: **Software & Products**, **AI & Aut
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/19%20MCPs-PR%C3%93PRIOS-6117C4?style=for-the-badge&labelColor=07080D" alt="19 MCPs próprios" />
+<img src="https://img.shields.io/badge/20%20MCPs-AMOSTRA%20P%C3%9ABLICA-6117C4?style=for-the-badge&labelColor=07080D" alt="20 MCPs com amostra pública" />
 <img src="https://img.shields.io/badge/VPS%20LINUX-DOCKER-00E5A0?style=for-the-badge&labelColor=07080D" alt="VPS Linux com Docker" />
 <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%95ES-n8n-A78BFA?style=for-the-badge&labelColor=07080D" alt="Automações em n8n" />
 
@@ -151,8 +151,9 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
   Robô de estudo para mini-índice no MetaTrader 5, com estratégias em módulos, travas de risco, backtest e painel web local.<br/>
   `Python` &nbsp;·&nbsp; `unittest`
 
-- **[19 MCPs próprios](https://portifolio.ricardosantosdev.tech/projetos/mcps.html)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+- **[MCPs próprios](https://portifolio.ricardosantosdev.tech/projetos/mcps.html)** &nbsp;<img src="https://img.shields.io/badge/produ%C3%A7%C3%A3o-privado-30363D?style=flat-square&labelColor=07080D" alt="produção: código privado" /> &nbsp;<a href="https://github.com/RicardovSantos?tab=repositories&q=-mcp"><img src="https://img.shields.io/badge/amostra-p%C3%BAblica-6117C4?style=flat-square&labelColor=07080D" alt="amostra: código público" /></a><br/>
   Servidores que ligam o Claude ao WhatsApp, ao Eneven Hub, ao Meta, ao Mercado Pago, ao Cloudflare, ao GitHub e a outros serviços. A escrita só acontece depois de prévia e confirmação.<br/>
+  **O código de produção é privado**, porque roda com as contas e os dados reais da Eneven. **A amostra é pública:** 20 repositórios (`cloudflare-mcp`, `whatsapp-evolution-mcp`, `stripe-mcp` e outros) com o mesmo código, limpos de dados sensíveis, com a escrita desligada por padrão e um README que começa pelo problema que cada um resolve.<br/>
   `Python` &nbsp;·&nbsp; `MCP SDK` &nbsp;·&nbsp; `Docker`
 
 - **Automações n8n** &nbsp;<a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-prospeccao.html"><img src="https://img.shields.io/badge/prospec%C3%A7%C3%A3o-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de prospecção" /></a> <a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-social.html"><img src="https://img.shields.io/badge/posts%20sociais-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de posts" /></a><br/>
