@@ -125,31 +125,19 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
 
 <br/>
 
-### Código aberto em destaque
+### Projetos maiores (código privado, em produção)
 
-<a href="https://github.com/RicardovSantos/cerebro-mcp"><img src="https://raw.githubusercontent.com/RicardovSantos/cerebro-mcp/main/docs/images/banner.svg" width="100%" alt="Cérebro MCP, servidor MCP de segundo cérebro com busca híbrida e escrita protegida" /></a>
-
-- **[Cérebro MCP](https://github.com/RicardovSantos/cerebro-mcp)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /><br/>
-  Servidor MCP que dá memória de longo prazo a assistentes de IA sobre um vault de notas em Markdown. Busca híbrida (BM25 e embeddings com fusão RRF, reranker e grafo de notas), escrita com trava de autorização humana e um commit por escrita. São 19 ferramentas, 89 testes e CI com varredura de segredos. Vem com um vault de exemplo para rodar em um minuto.<br/>
-  `Node.js` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `BM25` &nbsp;·&nbsp; `Embeddings` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `GitHub Actions`
-
-### Produtos próprios e automações
-
-- **[Eneven Agenda](https://portifolio.ricardosantosdev.tech/projetos/eneven-agenda.html)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<a href="https://github.com/RicardovSantos/eneven-agenda-inteligente"><img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /></a><br/>
-  SaaS de agendamento online para salões, estética e barbearias. A cliente marca sozinha pelo link do negócio e recebe lembrete automático no WhatsApp pela API oficial da Meta. No ar em [agenda.eneven.com.br](https://agenda.eneven.com.br).<br/>
+- **[Eneven Agenda](https://portifolio.ricardosantosdev.tech/projetos/eneven-agenda.html)** &nbsp;<img src="https://img.shields.io/badge/NO%20AR-00E5A0?style=flat-square&labelColor=07080D" alt="no ar" /> &nbsp;<a href="https://github.com/RicardovSantos/eneven-agenda-case-study"><img src="https://img.shields.io/badge/estudo%20de%20caso-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="estudo de caso público" /></a><br/>
+  SaaS de agendamento online para salões, estética e barbearias. A cliente marca sozinha pelo link do negócio e recebe lembrete automático no WhatsApp pela API oficial da Meta. No ar em [agenda.eneven.com.br](https://agenda.eneven.com.br/).<br/>
   `Next.js` &nbsp;·&nbsp; `TypeScript` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Drizzle` &nbsp;·&nbsp; `Mercado Pago` &nbsp;·&nbsp; `Docker`
 
-- **[Eneven Delivery](https://portifolio.ricardosantosdev.tech/projetos/eneven-delivery.html)** &nbsp;<img src="https://img.shields.io/badge/NOVO-00E5A0?style=flat-square&labelColor=07080D" alt="novo" /> &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+- **[Eneven Delivery](https://portifolio.ricardosantosdev.tech/projetos/eneven-delivery.html)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
   Plataforma de pedidos e operação para restaurantes e pizzarias: cardápio por link, painel de pedidos, KDS da cozinha, TV dos entregadores e tela de garçom. Em produção e em evolução; caixa e integrações com iFood e WhatsApp ainda não existem, e a página do projeto diz isso.<br/>
   `TypeScript` &nbsp;·&nbsp; `NestJS` &nbsp;·&nbsp; `Next.js` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Drizzle` &nbsp;·&nbsp; `Playwright`
 
 - **[Eneven Hub](https://portifolio.ricardosantosdev.tech/projetos/eneven-hub.html)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
   Sistema interno da Eneven Tech: prospecção, clientes, contratos, cobrança, projetos, hospedagem e suporte.<br/>
   `Node.js` &nbsp;·&nbsp; `Express` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Mercado Pago` &nbsp;·&nbsp; `Docker`
-
-- **[WinBot MT5](https://portifolio.ricardosantosdev.tech/projetos/winbot.html)** &nbsp;<img src="https://img.shields.io/badge/estudo-experimento-30363D?style=flat-square&labelColor=07080D" alt="estudo e experimento" /><br/>
-  Robô de estudo para mini-índice no MetaTrader 5, com estratégias em módulos, travas de risco, backtest e painel web local.<br/>
-  `Python` &nbsp;·&nbsp; `unittest`
 
 - **[MCPs próprios](https://portifolio.ricardosantosdev.tech/projetos/mcps.html)** &nbsp;<img src="https://img.shields.io/badge/produ%C3%A7%C3%A3o-privado-30363D?style=flat-square&labelColor=07080D" alt="produção: código privado" /> &nbsp;<a href="https://github.com/RicardovSantos?tab=repositories&q=-mcp"><img src="https://img.shields.io/badge/amostra-p%C3%BAblica-6117C4?style=flat-square&labelColor=07080D" alt="amostra: código público" /></a><br/>
   Servidores que ligam o Claude ao WhatsApp, ao Eneven Hub, ao Meta, ao Mercado Pago, ao Cloudflare, ao GitHub e a outros serviços. A escrita só acontece depois de prévia e confirmação.<br/>
@@ -160,11 +148,47 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
   Prospecção no WhatsApp com PostgreSQL e Evolution API. Posts, stories e carrossel publicados sozinhos com Claude, GPT Image e Meta Graph API.<br/>
   `n8n` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Evolution API` &nbsp;·&nbsp; `Meta Graph API`
 
-### Projetos públicos
+- **[WinBot MT5](https://portifolio.ricardosantosdev.tech/projetos/winbot.html)** &nbsp;<img src="https://img.shields.io/badge/estudo-experimento-30363D?style=flat-square&labelColor=07080D" alt="estudo e experimento" /><br/>
+  Robô de estudo para mini-índice no MetaTrader 5, com estratégias em módulos, travas de risco, backtest e painel web local.<br/>
+  `Python` &nbsp;·&nbsp; `unittest`
+
+### Código aberto em destaque
+
+<a href="https://github.com/RicardovSantos/cerebro-mcp"><img src="https://raw.githubusercontent.com/RicardovSantos/cerebro-mcp/main/docs/images/banner.svg" width="100%" alt="Cérebro MCP, servidor MCP de segundo cérebro com busca híbrida e escrita protegida" /></a>
+
+- **[Cérebro MCP](https://github.com/RicardovSantos/cerebro-mcp)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-p%C3%BAblico-6117C4?style=flat-square&labelColor=07080D" alt="código público" /><br/>
+  Servidor MCP que dá memória de longo prazo a assistentes de IA sobre um vault de notas em Markdown. Busca híbrida (BM25 e embeddings com fusão RRF, reranker e grafo de notas), escrita com trava de autorização humana e um commit por escrita. São 19 ferramentas, 89 testes e CI com varredura de segredos. Vem com um vault de exemplo para rodar em um minuto.<br/>
+  `Node.js` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `BM25` &nbsp;·&nbsp; `Embeddings` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `GitHub Actions`
+
+- **[Finance Dashboard MCP](https://github.com/RicardovSantos/finance-dashboard-mcp)**<br/>
+  Painel de finanças pessoais com servidor MCP somente leitura (Pluggy, SQLite, React PWA). Vem com dados de exemplo fictícios e modo demo.<br/>
+  `TypeScript` &nbsp;·&nbsp; `React` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `SQLite` &nbsp;·&nbsp; `PWA`
+
+- **[Prospect CRM](https://github.com/RicardovSantos/prospect-crm)**<br/>
+  CRM de prospecção multiempresa, com painel admin em Flask. Projeto de portfólio.<br/>
+  `Node.js` &nbsp;·&nbsp; `Express` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Flask` &nbsp;·&nbsp; `Multi-tenant`
+
+- **[Jewelry Store API](https://github.com/RicardovSantos/jewelry-store-api)**<br/>
+  E-commerce de semijoias: API com pedidos protegidos e webhook de pagamento assinado no Mercado Pago. Dados fictícios.<br/>
+  `Python` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Mercado Pago` &nbsp;·&nbsp; `JWT` &nbsp;·&nbsp; `Docker`
+
+- **[Debt Collection System](https://github.com/RicardovSantos/debt-collection-system)**<br/>
+  API REST de gestão de cobranças, com JWT por perfis e limite de tentativas de login. Dados fictícios.<br/>
+  `Java 21` &nbsp;·&nbsp; `Spring Boot` &nbsp;·&nbsp; `Spring Security` &nbsp;·&nbsp; `MySQL` &nbsp;·&nbsp; `Docker`
+
+- **[Credit Recovery Demo](https://github.com/RicardovSantos/credit-recovery-demo)**<br/>
+  Site institucional e painel de recuperação de crédito em HTML, CSS e JavaScript puros, com CSP. Demonstração de front-end com dados fictícios.<br/>
+  `HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript`
+
+### Outros projetos públicos
 
 - **[Mercadin-list](https://github.com/RicardovSantos/Mercadin-list)**<br/>
   Controle de compras de mercado em um arquivo HTML, com histórico, dashboard e dados salvos no navegador.<br/>
   `HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `IndexedDB`
+
+- **[Dividex](https://github.com/RicardovSantos/Dividex)**<br/>
+  Caderneta de dívidas mensais com parcelas, contas recorrentes, dashboard e dados salvos no navegador.<br/>
+  `HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript`
 
 - **[Wireframe-escopo-criador](https://github.com/RicardovSantos/Wireframe-escopo-criador)**<br/>
   Editor de wireframes de escopo no navegador, com modelos prontos e exportação em PNG, SVG e base64.<br/>
@@ -178,9 +202,9 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
   DevLog, plataforma familiar de estudos com metas, pontos e recompensas. Front-end em Vite e API em FastAPI.<br/>
   `JavaScript` &nbsp;·&nbsp; `Vite` &nbsp;·&nbsp; `Python` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `PostgreSQL`
 
-- **[Eletro-Santos-DB](https://github.com/RicardovSantos/Eletro-Santos-DB)**<br/>
-  Modelagem e scripts SQL de um e-commerce de eletroeletrônicos, com 15 tabelas em MySQL.<br/>
-  `MySQL` &nbsp;·&nbsp; `SQL` &nbsp;·&nbsp; `Modelagem de dados`
+- **[Eletro-Santos-DB](https://github.com/RicardovSantos/Eletro-Santos-DB)** e **[projeto-java-mysql](https://github.com/RicardovSantos/projeto-java-mysql)**<br/>
+  Modelagem e scripts SQL de um e-commerce de eletroeletrônicos, com 15 tabelas em MySQL, e a aplicação Java de console com JDBC que cadastra e edita essas tabelas.<br/>
+  `MySQL` &nbsp;·&nbsp; `SQL` &nbsp;·&nbsp; `Java` &nbsp;·&nbsp; `JDBC`
 
 ### Sites e institucional (entregues e próprios)
 
