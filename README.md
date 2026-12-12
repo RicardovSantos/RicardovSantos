@@ -144,6 +144,14 @@ Numa estrutura enxuta, **ocupo funções que num time grande são de várias pes
   **O código de produção é privado**, porque roda com as contas e os dados reais da Eneven. **A amostra é pública:** 20 repositórios (`cloudflare-mcp`, `whatsapp-evolution-mcp`, `stripe-mcp` e outros): versões limpas do mesmo projeto, sem dados sensíveis, com a escrita desligada por padrão e um README que começa pelo problema que cada um resolve.<br/>
   `Python` &nbsp;·&nbsp; `MCP SDK` &nbsp;·&nbsp; `Docker`
 
+- **Segundo cérebro (versão de produção)** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+  Meu vault pessoal de notas em Markdown, servido a assistentes de IA por um servidor MCP próprio: memória de longo prazo que uso no dia a dia. É privado porque guarda dados pessoais; a versão limpa e aberta é o Cérebro MCP, abaixo.<br/>
+  `Node.js` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `Markdown`
+
+- **Automação de vendas da Eneven** &nbsp;<img src="https://img.shields.io/badge/c%C3%B3digo-privado-30363D?style=flat-square&labelColor=07080D" alt="código privado" /><br/>
+  Fluxo comercial ligado ao Eneven Hub: agente de WhatsApp, escopo da landing page, orçamento em PDF e contrato com assinatura eletrônica.<br/>
+  `n8n` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `WhatsApp` &nbsp;·&nbsp; `Assinatura eletrônica`
+
 - **Automações n8n** &nbsp;<a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-prospeccao.html"><img src="https://img.shields.io/badge/prospec%C3%A7%C3%A3o-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de prospecção" /></a> <a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-social.html"><img src="https://img.shields.io/badge/posts%20sociais-ver%20p%C3%A1gina-6117C4?style=flat-square&labelColor=07080D" alt="Página da automação de posts" /></a><br/>
   Prospecção no WhatsApp com PostgreSQL e Evolution API. Posts, stories e carrossel publicados sozinhos com Claude, GPT Image e Meta Graph API.<br/>
   `n8n` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `Evolution API` &nbsp;·&nbsp; `Meta Graph API`
