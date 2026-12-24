@@ -339,11 +339,12 @@ def ilha(T):
     pilula = (f'<rect x="{n(cx - i["w"] / 2)}" y="{i["y"]}" width="{i["w"]}" height="{i["h"]}" rx="{n(i["h"] / 2)}" fill="#000">'
               + vai("x", cx - i["w"] / 2, esq) + vai("width", i["w"], i["W"]) + vai("height", i["h"], i["H"]) + vai("rx", i["h"] / 2, i["H"] / 2) + "</rect>")
     vivos = "".join(
-        f'<g opacity="0"><g id="av{k}">{a}</g><animate attributeName="opacity" values="0;1" dur=".3s" begin="t.begin+{n(1.15 + k * passo, 2)}s" fill="freeze"/>'
-        f'<animate attributeName="opacity" values="1;0" dur=".2s" begin="t.begin+{n(.8 + k * passo + 4.2)}s" fill="freeze"/></g>' for k, a in enumerate(avisos))
+        f'<g opacity="0"><use href="#av{k}"/><animate attributeName="opacity" values="0;1" dur=".3s" begin="t.begin+{n(1.15 + k * passo, 2)}s" fill="freeze"/>'
+        f'<animate attributeName="opacity" values="1;0" dur=".2s" begin="t.begin+{n(.8 + k * passo + 4.2)}s" fill="freeze"/></g>' for k in range(len(avisos)))
+    defs += "".join(f'<g id="av{k}">{a}</g>' for k, a in enumerate(avisos))
     lente = f'<circle cx="{n(cx + i["w"] / 2 - i["h"] / 2)}" cy="{n(i["y"] + i["h"] / 2)}" r="{n(i["h"] * .17)}" fill="#15142b"><animate attributeName="opacity" values="1;0" dur=".15s" begin="{abre}" fill="freeze"/><animate attributeName="opacity" values="0;1" dur=".3s" begin="{fecha.replace("s;", "s;")}" fill="freeze"/></circle>'
     parado = f'<rect x="{n(esq)}" y="{i["y"]}" width="{i["W"]}" height="{i["H"]}" rx="{n(i["H"] / 2)}" fill="#000"/><use href="#av2"/>'
-    return defs, f'{relogio(volta, 0)}<g class="v">{pilula}{lente}</g>{vivos}<g class="q">{parado}</g>'
+    return defs, f'{relogio(volta, 0)}<g class="v">{pilula}{lente}{vivos}</g><g class="q">{parado}</g>'
 
 
 def telas():

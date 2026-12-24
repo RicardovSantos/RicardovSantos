@@ -85,15 +85,15 @@
 
 Construo produtos digitais, da conversa com quem tem o problema até o sistema rodando. Analiso o processo, defino os requisitos e desenvolvo a solução: aplicações, APIs, bancos de dados, integrações e automações.
 
-Pela [Eneven Tech](https://eneven.com.br), empresa que fundei, mantenho produtos próprios e atendo clientes. Também desenvolvo servidores MCP, que deixam agentes de IA consultar e operar sistemas reais, sempre com prévia e confirmação antes de gravar.
+Pela [Eneven Tech](https://eneven.com.br), empresa que fundei, mantenho produtos próprios e atendo clientes. Também desenvolvo servidores MCP, que deixam agentes de IA consultar e operar sistemas reais.
 
 Estudo Ciência da Computação na UNICID, do grupo Cruzeiro do Sul.
 
 > **Aberto a oportunidades** como Engenheiro de Software, Forward Deployed Engineer, Product Engineer ou AI Solutions Engineer. São Paulo, presencial, híbrido ou remoto. O currículo em PDF está no [portfólio](https://portifolio.ricardosantosdev.tech).
 
-## Projetos em uso
+## Projetos próprios
 
-O código destes é privado. Cada um tem uma página que conta o problema, as decisões e os limites.
+O código destes é privado. Os nomes com link abrem a página que conta o problema, as decisões e os limites.
 
 | Projeto | O que faz |
 | :-- | :-- |
@@ -112,7 +112,7 @@ O código destes é privado. Cada um tem uma página que conta o problema, as de
 
 ### 20 servidores MCP
 
-São as versões públicas dos servidores que uso com as contas reais da Eneven, sem dados sensíveis e com a escrita desligada por padrão. Cada README começa pelo problema que o servidor resolve.
+São as versões públicas dos servidores que uso no dia a dia, sem dados sensíveis. A escrita vem desligada por padrão ou só acontece depois de prévia e confirmação. Cada README começa pelo problema que o servidor resolve.
 
 | Para | Servidores |
 | :-- | :-- |
