@@ -1,79 +1,79 @@
 <p align="center"
 ><a href="https://portifolio.ricardosantosdev.tech"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/topo.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/topo.svg"
 ><img src="assets/tela/grande/topo.svg" width="100%" align="top" alt="Ricardo Santos, Engenheiro de Software em São Paulo. Levo problemas de negócio até a produção. Forward Deployed Engineer, Product Engineer e AI Solutions Engineer."
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/eneven-agenda.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/agenda.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/agenda.svg"
 ><img src="assets/tela/grande/agenda.svg" width="25%" align="top" alt="Agenda: agendamento online"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/eneven-delivery.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/delivery.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/delivery.svg"
 ><img src="assets/tela/grande/delivery.svg" width="25%" align="top" alt="Delivery: pedidos de restaurante"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/eneven-hub.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/hub.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/hub.svg"
 ><img src="assets/tela/grande/hub.svg" width="25%" align="top" alt="Hub: gestão da Eneven"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/mcps.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/mcps.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/mcps.svg"
 ><img src="assets/tela/grande/mcps.svg" width="25%" align="top" alt="MCPs: IA ligada a sistemas"
 ></picture
 ></a
 ><a href="https://github.com/RicardovSantos/cerebro-mcp_Open"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/cerebro.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/cerebro.svg"
 ><img src="assets/tela/grande/cerebro.svg" width="25%" align="top" alt="Cérebro: memória para IA"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-prospeccao.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/prospeccao.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/prospeccao.svg"
 ><img src="assets/tela/grande/prospeccao.svg" width="25%" align="top" alt="Prospecção: fluxo n8n no WhatsApp"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/n8n-social.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/social.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/social.svg"
 ><img src="assets/tela/grande/social.svg" width="25%" align="top" alt="Social: posts automáticos"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech/projetos/winbot.html"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/winbot.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/winbot.svg"
 ><img src="assets/tela/grande/winbot.svg" width="25%" align="top" alt="WinBot: estudo no MetaTrader"
 ></picture
 ></a
 ><a href="https://portifolio.ricardosantosdev.tech"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/portfolio.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/portfolio.svg"
 ><img src="assets/tela/grande/portfolio.svg" width="25%" align="top" alt="Portfólio"
 ></picture
 ></a
 ><a href="https://www.linkedin.com/in/ricardo-santos-0ba84b384"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/linkedin.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/linkedin.svg"
 ><img src="assets/tela/grande/linkedin.svg" width="25%" align="top" alt="LinkedIn"
 ></picture
 ></a
 ><a href="https://wa.me/5511988240918"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/whatsapp.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/whatsapp.svg"
 ><img src="assets/tela/grande/whatsapp.svg" width="25%" align="top" alt="WhatsApp"
 ></picture
 ></a
 ><a href="mailto:ricardovieirads@outlook.com"
 ><picture
-><source media="(max-width: 600px), (min-width: 768px) and (max-width: 950px)" srcset="assets/tela/pequena/email.svg"
+><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/email.svg"
 ><img src="assets/tela/grande/email.svg" width="25%" align="top" alt="E-mail"
 ></picture
 ></a
