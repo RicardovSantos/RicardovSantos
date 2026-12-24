@@ -65,7 +65,7 @@
 ><img src="assets/tela/grande/linkedin.svg" width="25%" align="top" alt="LinkedIn"
 ></picture
 ></a
-><a href="https://wa.me/5511988240918"
+><a href="https://wa.me/5511960948053"
 ><picture
 ><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/tela/pequena/whatsapp.svg"
 ><img src="assets/tela/grande/whatsapp.svg" width="25%" align="top" alt="WhatsApp"
@@ -194,4 +194,4 @@ A Eneven começou com sites e landing pages para os estúdios do meu bairro. Ess
   <img src="https://raw.githubusercontent.com/RicardovSantos/RicardovSantos/output/github-snake.svg" width="100%" alt="Cobra percorrendo o meu gráfico de contribuições">
 </picture>
 
-<p align="center"><a href="https://portifolio.ricardosantosdev.tech">Portfólio</a> &nbsp; <a href="https://www.linkedin.com/in/ricardo-santos-0ba84b384">LinkedIn</a> &nbsp; <a href="https://instagram.com/ricardo.vsr">Instagram</a> &nbsp; <a href="https://wa.me/5511988240918">WhatsApp</a> &nbsp; <a href="mailto:ricardovieirads@outlook.com">ricardovieirads@outlook.com</a></p>
+<p align="center"><a href="https://portifolio.ricardosantosdev.tech">Portfólio</a> &nbsp; <a href="https://www.linkedin.com/in/ricardo-santos-0ba84b384">LinkedIn</a> &nbsp; <a href="https://instagram.com/ricardo.vsr">Instagram</a> &nbsp; <a href="https://wa.me/5511960948053">WhatsApp</a> &nbsp; <a href="mailto:ricardovieirads@outlook.com">ricardovieirads@outlook.com</a></p>
