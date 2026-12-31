@@ -110,6 +110,12 @@ O código destes é privado. Os nomes com link abrem a página que conta o probl
 
 **[Cérebro MCP](https://github.com/RicardovSantos/cerebro-mcp_Open)** dá memória de longo prazo a assistentes de IA sobre uma pasta de notas em Markdown. Tem busca híbrida (BM25, embeddings e reranker), escrita com autorização humana e um commit por escrita. Vem com um vault de exemplo para rodar em um minuto.
 
+### Por dentro da IA
+
+<a href="https://por-dentro-da-ia.desenvolvedor.uk"><img src="https://raw.githubusercontent.com/RicardovSantos/por-dentro-da-ia/main/imagens/tela.jpg" width="100%" alt="Por dentro da IA: a rede de neurônios em 3D e um raio escolhendo a palavra Brasília"></a>
+
+**[Por dentro da IA](https://github.com/RicardovSantos/por-dentro-da-ia)** mostra uma IA de verdade escrevendo, palavra por palavra: o que ela lê, os 86.016 neurônios das 28 camadas e as chances de cada resposta. O modelo roda no aparelho de quem abre, sem servidor de IA. **[Abra no navegador](https://por-dentro-da-ia.desenvolvedor.uk)**, sem instalar nada, ou leia [como foi feito](https://portifolio.ricardosantosdev.tech/projetos/por-dentro-da-ia.html). <sub>JavaScript, WebAssembly, WebGL, Docker</sub>
+
 ### 20 servidores MCP
 
 São as versões públicas dos servidores que uso no dia a dia, sem dados sensíveis. A escrita vem desligada por padrão ou só acontece depois de prévia e confirmação. Cada README começa pelo problema que o servidor resolve.
